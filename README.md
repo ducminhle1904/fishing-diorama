@@ -64,6 +64,6 @@ npm run build
 
 Cấu trúc mã nguồn, quy ước khi sửa và cách cho máy tự chơi thử nằm trong [CLAUDE.md](CLAUDE.md).
 
-## Tài nguyên
+## Giấy phép
 
-Model 3D đều là CC0, lấy từ [poly.pizza](https://poly.pizza), danh sách đầy đủ ở [CREDITS.md](CREDITS.md). Nhạc và tiếng động do code tạo ra khi chạy.
+Mã nguồn theo [giấy phép MIT](LICENSE). Model 3D đều là CC0, lấy từ [poly.pizza](https://poly.pizza), danh sách đầy đủ ở [CREDITS.md](CREDITS.md). Nhạc và tiếng động do code tạo ra khi chạy.
